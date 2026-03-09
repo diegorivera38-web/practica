@@ -1,0 +1,42 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  background-color: rosybrown;
+  height: 50px;
+  display: flex;
+  justify-content: space-between;
+}
+nav a {
+  color: linen;
+  text-decoration: none;
+  margin: auto;
+}
+nav a:hover {
+  color: sienna;
+}
+
+nav a {
+  font-family: 'Monospace', courier-new;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+}
+
+nav {
+ <nav>
+  <a href="index.html">Inicio</a>
+  <a href="videos.html">Videos</a>
+  <a href="fotos.html">Fotos</a>
+  <a href="pais.html">País</a>
+  <a href="https://monlaferte.komi.io/">Website</a>
+</nav>
+}
+
+
+galeria {
+  width: 200px;
+}
+    
